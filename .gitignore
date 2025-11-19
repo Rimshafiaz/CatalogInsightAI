@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE / Project configs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.streamlit/
+
+# Test caches
+.pytest_cache/
+
+# ChromaDB / Local DBs
+chroma_db/
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Caches / Temporary files
+.cache/
+*.tmp
+*.bak
+
+DTS-Phase 3.doc
+README.md
+SETUP_GUIDE.md
+test_setup.py
